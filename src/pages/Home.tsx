@@ -27,7 +27,7 @@ export function Home() {
   const { t } = useTranslation();
 
   useSeo({
-    title: t('home.hero.tagline1', { defaultValue: 'Panchakarma & Ayurvedic Wellness Clinic in Nashik | One Wellness' }),
+    title: 'One Wellness Clinic & Research Center | Nashik',
     description: t('home.hero.description', {
       defaultValue: 'Experience personalised Panchakarma, Ayurvedic therapies, rejuvenation and holistic wellness at One Wellness Clinic & Research Center in Nashik. Book an Ayurvedic consultation today.'
     }),
